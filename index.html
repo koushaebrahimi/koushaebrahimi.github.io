@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abolfazl (Kousha) Ebrahimi | Cosmologist</title>
+    <style>
+        :root {
+            --bg-dark: rgba(5, 5, 5, 0.88); /* Dark overlay for text readability */
+            --text: #e0e0e0;
+            --accent: #4db8ff;
+            --muted: #aaa;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: var(--text);
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            /* Actual Galaxy Image Background */
+            background: linear-gradient(var(--bg-dark), var(--bg-dark)), 
+                        url('galaxy.jpg') no-repeat center center fixed;
+            background-size: cover;
+        }
+        
+        .container {
+            max-width: 850px;
+            margin: 0 auto;
+            padding: 3rem 2rem;
+        }
+        h1, h2, h3 { color: #ffffff; margin-bottom: 0.5rem; }
+        h1 { font-size: 2.5rem; letter-spacing: 1px; text-shadow: 0 2px 4px rgba(0,0,0,0.8); }
+        h2 { font-size: 1.5rem; border-bottom: 1px solid rgba(255,255,255,0.2); padding-bottom: 0.3rem; margin-top: 2.5rem; color: var(--accent); }
+        a { color: var(--accent); text-decoration: none; transition: color 0.2s; }
+        a:hover { color: #fff; text-decoration: underline; }
+        
+        .header { text-align: center; margin-bottom: 3rem; }
+        .subtitle { font-size: 1.2rem; color: var(--muted); margin-bottom: 1rem; }
+        .links { display: flex; justify-content: center; gap: 1rem; flex-wrap: wrap; font-size: 0.9rem; }
+        
+        .cv-btn {
+            display: inline-block;
+            margin-top: 1.5rem;
+            padding: 0.6rem 1.5rem;
+            border: 1px solid var(--accent);
+            border-radius: 4px;
+            color: var(--accent);
+            font-weight: bold;
+            background: rgba(0,0,0,0.5);
+            transition: all 0.3s;
+        }
+        .cv-btn:hover { background: var(--accent); color: #000; text-decoration: none; }
+
+        .item { margin-bottom: 1.5rem; }
+        .item-title { font-weight: bold; color: #fff; font-size: 1.1rem; }
+        .item-date { float: right; color: var(--muted); font-size: 0.9rem; font-weight: normal;}
+        .item-sub { color: var(--muted); font-size: 0.95rem; margin-bottom: 0.3rem; }
+        
+        ul { padding-left: 1.2rem; }
+        li { margin-bottom: 0.5rem; }
+        
+        /* Hobbies Section with Image */
+        .hobbies-container {
+            display: flex;
+            gap: 2rem;
+            align-items: center;
+            background: rgba(0,0,0,0.4);
+            padding: 1.5rem;
+            border-radius: 8px;
+            border: 1px solid rgba(255,255,255,0.1);
+        }
+        .hobbies-text { flex: 1; font-size: 0.95rem; color: #ccc; line-height: 1.8;}
+        .hobbies-img {
+            width: 200px;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 8px;
+            border: 2px solid var(--accent);
+        }
+        @media (max-width: 600px) { 
+            .hobbies-container { flex-direction: column; text-align: center; }
+            .hobbies-img { width: 100%; height: auto; }
+            .item-date { float: none; display: block; margin-bottom: 0.2rem;}
+        }
+        
+        footer { text-align: center; margin-top: 4rem; padding-top: 2rem; border-top: 1px solid rgba(255,255,255,0.1); font-size: 0.85rem; color: var(--muted); }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <h1>Abolfazl (Kousha) Ebrahimi</h1>
+            <div class="subtitle">Ph.D. Student in Gravitation & Cosmology</div>
+            <div class="links">
+                <a href="mailto:koushaeb79@gmail.com">Email</a> | 
+                <a href="https://www.linkedin.com/in/abolfazl-ebrahimi-174397365" target="_blank">LinkedIn</a> | 
+                <a href="https://github.com/koushaebrahimi" target="_blank">GitHub</a>
+            </div>
+            <a href="academic_cv.pdf" class="cv-btn" target="_blank">Download Full CV (PDF)</a>
+        </header>
+
+        <!-- Education -->
+        <section>
+            <h2>Education</h2>
+            <div class="item">
+                <span class="item-title">Ph.D. in Physics (Gravitation & Cosmology)</span>
+                <span class="item-date">2026 - Present</span>
+                <div class="item-sub">Kharazmi University, Tehran</div>
+            </div>
+            <div class="item">
+                <span class="item-title">M.Sc. in Physics (Cosmology)</span>
+                <span class="item-date">2023 - 2026</span>
+                <div class="item-sub">Shahid Beheshti University, Tehran | GPA: 18.3/20 (Full Scholarship)</div>
+                <div style="font-size: 0.9rem; margin-top: 0.5rem; color: #fff;"><i>Thesis: Probing Interacting Dark Energy via Morphology of Cosmic Structures</i></div>
+            </div>
+            <div class="item">
+                <span class="item-title">B.Sc. in Physics</span>
+                <span class="item-date">2019 - 2023</span>
+                <div class="item-sub">K. N. Toosi University of Technology, Tehran | GPA: 16.80/20 (Ranked 4th / Top 6%)</div>
+            </div>
+        </section>
+
+        <!-- Research & Publications -->
+        <section>
+            <h2>Research & Publications</h2>
+            <p style="color: var(--muted); margin-bottom: 1rem;">
+                <strong>Interests:</strong> Alternative Dark Energy Models, Large Scale Structures (Voids & Topology), Numerical Simulations, Computational Physics.
+            </p>
+            
+            <div class="item">
+                <span class="item-title">Constraining Interacting Viscous Dark Energy with BAO and SNIa</span><br>
+                <span class="item-sub">A. Ebrahimi, M. H. Jalali Kanafi, S. M. S. Movahed.</span><br>
+                <span style="font-size: 0.9rem; color: #fff;">Poster & Proceedings, Conference on Gravitation & Cosmology (Kharazmi Univ., 2026).</span>
+            </div>
+            
+            <div class="item">
+                <span class="item-title">Research Experience</span><br>
+                <span class="item-sub">Cosmology & Large Scale Structure (2023 - Present)</span>
+                <ul>
+                    <li>Dynamical stability of DE models and structure formation under Prof. S. M. S. Movahed.</li>
+                    <li>Impacts of dark energy on large scale structure via void dynamics under Dr. Mina Ghodsi Yengejeh.</li>
+                </ul>
+                <span class="item-sub">Quantum Computing & Proton Therapy (2021 - 2022)</span>
+                <ul>
+                    <li>Optimization of quantum circuits using <strong>QUBO formalism</strong> for quantum cryptography (Narges Khezri).</li>
+                    <li>Proton beam radiation and Bragg Peak numerical simulation (Monte Carlo) under Prof. F. S. Rasouli.</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Experience & Skills -->
+        <section>
+            <h2>Experience & Skills</h2>
+            <div class="item">
+                <span class="item-title">IT Support & R&D Data Analyst</span>
+                <span class="item-date">2026 - Present</span>
+                <div class="item-sub">Zarrin Group Co., Tehran</div>
+                <ul>
+                    <li>Developing Python/Java data analysis workflows to automate administrative processes.</li>
+                    <li>Current R&D: Designing optimization platforms for business process bottlenecks.</li>
+                </ul>
+            </div>
+            <div class="item">
+                <span class="item-title">Teaching Assistant - Physics</span>
+                <span class="item-date">Fall 2021, Fall 2022</span>
+                <div class="item-sub">K.N. Toosi University of Technology</div>
+            </div>
+            <div class="item">
+                <span class="item-title">Technical Toolkit</span>
+                <div class="item-sub" style="margin-top: 0.3rem;">
+                    <strong>Programming:</strong> Python, Java, C, CAMB, Cobaya, Wolfram Mathematica, MATLAB, Fortran, Git.<br>
+                    <strong>Scientific:</strong> Minkowski Functionals, Summary Statistics, Parameter Estimation (Fisher Forecast), Monte Carlo methods.
+                </div>
+            </div>
+        </section>
+
+        <!-- Personal / Hobbies with Image -->
+        <section>
+            <h2>Beyond Academia</h2>
+            <div class="hobbies-container">
+                <div class="hobbies-text">
+                    When I'm not studying the cosmos, I find joy in music, playing the Piano, Tar, and Santur. I am also an avid runner and swimmer. I love reading historical books and harbor a quiet dream of living on a farm and raising cows. I also enjoy equestrianism, and share my life with a beloved little cockatiel.
+                </div>
+                <!-- Placeholder image for Piano/Music -->
+                <img src="piano.jpg" alt="Piano Keys" class="hobbies-img">
+            </div>
+        </section>
+
+        <footer>
+            &copy; 2026 Abolfazl (Kousha) Ebrahimi. Built for the Universe.
+        </footer>
+    </div>
+</body>
+</html>
